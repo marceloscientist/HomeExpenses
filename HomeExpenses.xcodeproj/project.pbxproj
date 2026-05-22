@@ -24,25 +24,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		524660E12FBDCC45005E61B5 /* HomeExpenses.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HomeExpenses.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		524660F32FBDCC46005E61B5 /* HomeExpensesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HomeExpensesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		524660FD2FBDCC47005E61B5 /* HomeExpensesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HomeExpensesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		524660E12FBDCC45005E61B5 /* HomeExpenses.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = HomeExpenses.app; path = "/Users/msantan3/Developer/HomeExpenses/build/Debug-iphoneos/HomeExpenses.app"; sourceTree = "<absolute>"; };
+		524660F32FBDCC46005E61B5 /* HomeExpensesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = HomeExpensesTests.xctest; path = "/Users/msantan3/Developer/HomeExpenses/build/Debug-iphoneos/HomeExpenses.app/PlugIns/HomeExpensesTests.xctest"; sourceTree = "<absolute>"; };
+		524660FD2FBDCC47005E61B5 /* HomeExpensesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = HomeExpensesUITests.xctest; path = "/Users/msantan3/Developer/HomeExpenses/build/Debug-iphoneos/HomeExpensesUITests-Runner.app/PlugIns/HomeExpensesUITests.xctest"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		524660E32FBDCC45005E61B5 /* HomeExpenses */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = HomeExpenses;
-			sourceTree = "<group>";
-		};
-		524660F62FBDCC46005E61B5 /* HomeExpensesTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = HomeExpensesTests;
-			sourceTree = "<group>";
-		};
-		524661002FBDCC47005E61B5 /* HomeExpensesUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = HomeExpensesUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -76,20 +66,7 @@
 			isa = PBXGroup;
 			children = (
 				524660E32FBDCC45005E61B5 /* HomeExpenses */,
-				524660F62FBDCC46005E61B5 /* HomeExpensesTests */,
-				524661002FBDCC47005E61B5 /* HomeExpensesUITests */,
-				524660E22FBDCC45005E61B5 /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		524660E22FBDCC45005E61B5 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				524660E12FBDCC45005E61B5 /* HomeExpenses.app */,
-				524660F32FBDCC46005E61B5 /* HomeExpensesTests.xctest */,
-				524660FD2FBDCC47005E61B5 /* HomeExpensesUITests.xctest */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -130,9 +107,6 @@
 			dependencies = (
 				524660F52FBDCC46005E61B5 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				524660F62FBDCC46005E61B5 /* HomeExpensesTests */,
-			);
 			name = HomeExpensesTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +126,6 @@
 			);
 			dependencies = (
 				524660FF2FBDCC47005E61B5 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				524661002FBDCC47005E61B5 /* HomeExpensesUITests */,
 			);
 			name = HomeExpensesUITests;
 			packageProductDependencies = (
@@ -196,7 +167,7 @@
 			mainGroup = 524660D82FBDCC45005E61B5;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 524660E22FBDCC45005E61B5 /* Products */;
+			productRefGroup = 524660D82FBDCC45005E61B5;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
